@@ -1,0 +1,78 @@
+:root {
+    --primary: #ff3b3b;
+    --bg: #0d0d0d;
+    --card: #161616;
+    --text: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); }
+
+/* HERO COM BACKGROUND */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    /* Imagem de um mapa épico de BedWars */
+    background: url('https://wallpapercave.com/wp/wp8950005.jpg') center/cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(13,13,13,1));
+}
+
+.hero-content { position: relative; z-index: 2; padding: 0 20px; }
+.hero h1 { font-size: 5rem; font-weight: 800; line-height: 1.1; margin-bottom: 20px; }
+.hero h1 span { color: var(--primary); text-shadow: 0 0 30px rgba(255, 59, 59, 0.6); }
+
+/* Navbar */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.2rem 8%; background: rgba(0,0,0,0.9);
+    position: fixed; width: 100%; top: 0; z-index: 1000;
+    border-bottom: 1px solid #222; backdrop-filter: blur(5px);
+}
+.logo { font-size: 1.4rem; font-weight: 800; color: var(--primary); }
+nav a { color: white; text-decoration: none; margin-left: 25px; font-weight: 600; font-size: 0.9rem; transition: 0.3s; }
+nav a:hover { color: var(--primary); }
+
+/* Cards & Grids */
+.section { padding: 80px 8%; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 40px; }
+
+.card {
+    background: var(--card); padding: 25px; border-radius: 15px;
+    border: 1px solid #222; transition: 0.4s; position: relative; overflow: hidden;
+}
+.card:hover { transform: translateY(-10px); border-color: var(--primary); box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+
+/* YouTuber Profile Img */
+.profile-pic {
+    width: 80px; height: 80px; border-radius: 50%; 
+    margin-bottom: 15px; border: 3px solid var(--primary);
+}
+
+/* Texture Pack Img */
+.pack-img {
+    width: 100%; height: 150px; object-fit: cover;
+    border-radius: 10px; margin-bottom: 15px;
+}
+
+.ip-tag { background: #222; padding: 5px 12px; border-radius: 5px; color: #00ff88; font-weight: bold; font-family: monospace; }
+
+/* Animações reveal */
+.reveal { opacity: 0; transform: translateY(40px); transition: 0.8s ease-out; }
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+/* Botões */
+.btn { padding: 12px 30px; background: var(--primary); color: white; text-decoration: none; border-radius: 8px; font-weight: bold; }
+.btn-outline { background: transparent; border: 2px solid white; margin-left: 10px; }
+.btn-small { display: block; width: 100%; margin-top: 15px; text-align: center; background: #333; color: white; padding: 10px; text-decoration: none; border-radius: 5px; }
+.btn-small:hover { background: var(--primary); }
+
+footer { padding: 40px; text-align: center; border-top: 1px solid #222; }
